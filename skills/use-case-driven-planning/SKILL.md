@@ -10,6 +10,12 @@ Treat each use case as a completion target. When planning its implementation, de
 - Apply `plan-driven-planning` for settled design provenance, plan structure, dependencies, authoritative state, and concurrency constraints.
 - Apply `diagonal-progress-planning` to stage partial results for one or more use cases. Coordinate across use cases when several are relevant.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 計画 | ユースケース単位で実装を計画する |
+
 ## Plan the use-case boundary
 
 Begin with settled requirements, established implementation results, and the current repository planning state.
